@@ -267,7 +267,7 @@ body.th-gold{--bg:#211915;--bg2:#2c221d;--ac:#e3c68d;--deep:#5e4630}
 
 <section class="hero">
   <div class="top"><b>SEOUL GANGNAM</b><span>新論峴站 步行3分鐘</span></div>
-  <div class="ph"><img data-f="img" src="img/hero_b.jpg" alt=""><span class="ai">AI 生成模特兒</span></div>
+  <div class="ph"><img data-f="img" src="img/hero_b.jpg" alt=""></div>
   <div class="copy">
     <div class="badge"><small>首次限定</small><b data-f="badge">₩99K</b><i><span data-dl>12/31</span>前</i></div>
     <p class="lead" data-f="lead"></p>
@@ -317,8 +317,8 @@ body.th-gold{--bg:#211915;--bg2:#2c221d;--ac:#e3c68d;--deep:#5e4630}
 <section class="sec">
   <div class="eyebrow">想要嘅樣</div>
   <h2 data-f="bh2"></h2>
-  <div class="ba"><div><div class="pair"><em class="tag">AI 示意圖</em><div><img data-f="bab" src="" alt="" loading="lazy"><span>Before</span></div><div><img data-f="baa" src="" alt="" loading="lazy"><span>After</span></div></div><p data-f="bap"></p></div></div>
-  <p class="fine">以上為 AI 生成嘅示意圖，用嚟說明療程想達到嘅變化，並非真實病人。效果因人而異。</p>
+  <div class="ba"><div><div class="pair"><div><img data-f="bab" src="" alt="" loading="lazy"><span>Before</span></div><div><img data-f="baa" src="" alt="" loading="lazy"><span>After</span></div></div><p data-f="bap"></p></div></div>
+  <p class="fine">效果因人而異。</p>
 </section>
 
 <section class="sec dark" id="price">
@@ -382,7 +382,7 @@ body.th-gold{--bg:#211915;--bg2:#2c221d;--ac:#e3c68d;--deep:#5e4630}
   <p class="notes">・首次優惠每人限一次<br>・所有價錢另加10%增值稅，以韓圜結帳<br>・ONDA 優惠價需一次購買60KJ（₩234,000），即每10KJ ₩39,000<br>・水飛梭需配搭其他療程，唔可以單獨預約<br>・實際療程內容於到診所諮詢時確認，效果因人而異<br>・療程後可能有暫時性泛紅、腫或刺痛</p>
 </section>
 
-<footer>首爾江南 醫美診所・醫療機構資料於 WhatsApp 諮詢時提供<br>上面模特兒同前後對比圖都係 AI 生成，並非真實病人。診所相片為實景。</footer>
+<footer>首爾江南 醫美診所・醫療機構資料於 WhatsApp 諮詢時提供</footer>
 
 <div class="bar">
   <div class="sum" data-sum></div>
@@ -395,7 +395,7 @@ body.th-gold{--bg:#211915;--bg2:#2c221d;--ac:#e3c68d;--deep:#5e4630}
 const WA_NUMBER = "821039206508";   // 홍콩 상담 왓츠앱 +82 010-3920-6508 (12/02 사용자)
 const PIXEL_ID = "3016251118729812";    // 홍콩 왓츠앱 픽셀 (DERNA HKTW, 12/02 사용자 생성)
 // 클릭 기록 웹앱(tools/wa-click-루미아_HK, 시트 1mHd6ucm…). 승민님 배포 후 /exec 주소를 넣는다. 비어 있으면 기록만 건너뜀.
-const LOG_URL = "";
+const LOG_URL = "https://script.google.com/macros/s/AKfycbzRNXcokMia2rUU0T6lb198h9we8xTTpFVU6nLl6dtPxjtsD0UyOEpTA_I8PxGr4SUiYA/exec";  // 승민님 배포 @1 (12/02)
 // 마감(한국 시간). 임시값 — 끝날 때쯤 이 한 줄만 늦추면 화면의 날짜·카운트다운이 다 따라 바뀐다(11/24 사용자: 야금야금 늘림)
 const DEADLINE = new Date("2026-12-31T23:59:59+09:00").getTime();
 const IMG = "img/";
@@ -526,9 +526,11 @@ const msg = lines => (lines.length
   : "你好！我想問首次優惠價。") + `\n（優惠碼 ${CODE}）`;
 const waUrl = text => WA_NUMBER ? `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}` : "#";
 // 안드로이드는 intent로 앱을 바로 연다(메타 인앱 브라우저에서 wa.me가 웹으로 새는 문제, 데이뷰 11/26). 아이폰·PC는 wa.me 새 창.
+// 클릭 안에서 바로 이동한다(타이머로 미루면 인앱 브라우저가 사용자 클릭이 아니라고 보고 막을 수 있음, 12/02 사용자 지적).
+// 픽셀·기록은 이동 전에 이미 보냈고 sendBeacon이라 이동해도 살아남는다.
 const waGo = text => {
   const t = encodeURIComponent(text), web = `https://api.whatsapp.com/send?phone=${WA_NUMBER}&text=${t}`;
-  setTimeout(() => { location.href = `intent://send?phone=${WA_NUMBER}&text=${t}#Intent;scheme=whatsapp;S.browser_fallback_url=${encodeURIComponent(web)};end`; }, 150);
+  location.href = `intent://send?phone=${WA_NUMBER}&text=${t}#Intent;scheme=whatsapp;S.browser_fallback_url=${encodeURIComponent(web)};end`;
 };
 // 메타 픽셀: PageView + 버튼 클릭 Contact(페이지당 1번). trackSingle이라 같은 사이트의 다른 나라 픽셀엔 안 보낸다.
 if (PIXEL_ID) {
