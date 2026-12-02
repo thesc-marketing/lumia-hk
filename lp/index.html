@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>首爾江南 首次優惠</title>
+<meta name="description" content="首爾江南・新論峴站步行3分鐘。Rejuran 三文魚針、ONDA 微波拉提、Ulthera 超聲刀首次優惠，WhatsApp 中文諮詢。">
+<!-- 2026-11-24 Claude: 영미권 XERF 시술형 랜딩(성과 좋음)을 그대로 바꿔 만든 대만 번체판. 사용자: "세르프 광고 잘되니까 이걸 바꾸라고". -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1c0308;--bg2:#2a0710;--ac:#ff9aa8;--deep:#a51f3a;--ink:#1c1a19;--body:#4a4543;--sub:#8a8380;--line:#eee6e3;--cream:#fbf5f3;--wa:#25d366;--sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;--serif:"Playfair Display",Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#e7e4e1;font-family:var(--sans);color:var(--ink);line-height:1.5}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:480px;margin:0 auto;background:#fff;padding-bottom:118px;position:relative;overflow:clip}
+
+/* 맨 위 마감 띠 */
+.urg{position:sticky;top:0;z-index:20;background:var(--deep);color:#fff;font-size:14px;font-weight:700;text-align:center;padding:10px 10px;letter-spacing:.01em}
+.urg b{font-variant-numeric:tabular-nums;font-size:16px;font-weight:900;color:#ffd9de;margin:0 2px}
+
+/* 표지 */
+.hero{position:relative;background:var(--bg);color:#fff;padding-bottom:26px}
+.hero .top{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:14px 18px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;opacity:.92}
+.hero .top b{font-weight:700;letter-spacing:.16em}
+.hero .ph{position:relative;aspect-ratio:390/415;overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.hero .ph::after{content:"";position:absolute;left:0;right:0;bottom:0;height:42%;background:linear-gradient(transparent,var(--bg))}
+.hero .ai{position:absolute;top:44px;right:12px;z-index:3;font-size:9.5px;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:20px;opacity:.85}
+.hero .copy{position:relative;z-index:2;margin-top:-104px;padding:0 22px}
+.hero .lead{font-size:16px;line-height:1.35;font-weight:500;opacity:.95;max-width:62%}
+.hero h1{font-size:clamp(36px,10.6vw,43px);line-height:1.02;font-weight:900;letter-spacing:-.03em;margin-top:8px}
+.hero h1 em{font-style:normal;color:var(--ac)}
+.badge{position:absolute;right:16px;top:-22px;width:112px;height:112px;border-radius:50%;background:var(--ac);color:#3a0612;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(8deg);box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.badge small{font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.badge b{font-size:25px;font-weight:900;letter-spacing:-.03em;line-height:1.05}
+.badge i{font-style:normal;font-size:11px;font-weight:700}
+.pricebox{padding:4px 22px 0}
+.pricebox .row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:16px}
+.pricebox .now{font-size:36px;font-weight:900;letter-spacing:-.03em;color:var(--ac);line-height:1.1}
+.pricebox s{font-size:14.5px;opacity:.6}
+.pricebox p{font-size:13px;opacity:.85;margin-top:4px}
+.cdl{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ac);margin-top:18px}
+.cd{display:flex;align-items:flex-start;margin-top:4px}
+.cd span{position:relative;padding-right:30px;font-size:46px;font-weight:800;letter-spacing:-.04em;line-height:1.05;font-variant-numeric:tabular-nums;color:#fff}
+.cd span+span::before{content:":";position:absolute;left:-21px;top:-3px;font-weight:400;color:var(--ac);opacity:.9}
+.cd span:last-child{padding-right:0}
+.cd span small{display:block;font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-top:5px;padding-left:2px}
+.cta2{display:flex;gap:8px;margin-top:8px}
+.ctaline{margin-top:18px;font-size:13.5px;font-weight:700;text-align:center;letter-spacing:-.01em}
+.ctaline b{color:var(--deep)}
+.hero .ctaline b{color:var(--ac)}
+.btn{flex:1 1 0;min-width:0;height:52px;border-radius:12px;color:#fff;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.wa{background:var(--wa)}
+.btn.ig{background:linear-gradient(45deg,#f9a13a,#e1306c 55%,#833ab4)}
+.rate0{display:flex;align-items:center;gap:8px;margin-top:14px;font-size:12.5px;opacity:.92}
+.rate0 i{font-style:normal;color:#f2b84b;letter-spacing:1px}
+
+/* 본문 공통 */
+.sec{padding:40px 22px}
+.sec.cream{background:var(--cream)}
+.sec.dark{background:var(--bg);color:#fff}
+.eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--deep)}
+.dark .eyebrow{color:var(--ac)}
+h2{font-size:27px;line-height:1.16;font-weight:800;letter-spacing:-.025em;margin-top:8px}
+h2 em{font-family:var(--serif);font-style:italic;font-weight:500;color:var(--deep);letter-spacing:-.01em}
+.dark h2 em{color:var(--ac)}
+.s{font-size:14px;color:var(--body);margin-top:10px}
+.dark .s{color:rgba(255,255,255,.78)}
+.fine{font-size:11.5px;color:var(--sub);margin-top:12px;line-height:1.5}
+.dark .fine{color:rgba(255,255,255,.55)}
+
+/* 고민 */
+.worry{list-style:none;margin-top:20px;display:grid;gap:10px}
+.worry li{background:#fff;border:1px solid var(--line);border-radius:16px 16px 16px 4px;padding:14px 16px;font-size:15px;font-weight:600;box-shadow:0 2px 10px rgba(60,20,20,.04)}
+.worry li:nth-child(2){border-radius:16px 16px 4px 16px;margin-left:28px}
+.worry li span{display:block;font-size:12.5px;font-weight:500;color:var(--sub);margin-top:2px}
+.answer{margin-top:18px;font-size:17px;font-weight:800;text-align:center;color:var(--deep)}
+
+/* 세르프 3가지 */
+.pts{list-style:none;margin-top:22px;display:grid;gap:0;border-top:1px solid rgba(255,255,255,.14)}
+.pts li{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.pts i{font-style:normal;font-family:var(--serif);font-size:30px;color:var(--ac);line-height:1}
+.pts b{font-size:17px;font-weight:800;display:block}
+.pts span{font-size:13.5px;color:rgba(255,255,255,.75);display:block;margin-top:3px}
+.dev{margin-top:22px;border-radius:14px;overflow:hidden;position:relative}
+.dev img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 36%}
+.dev figcaption{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.55);color:#fff;font-size:11.5px;padding:4px 9px;border-radius:20px}
+
+/* 원리 그림 */
+.depth{margin-top:22px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.depth .lay{display:grid;grid-template-columns:92px 1fr;align-items:center;gap:12px;padding:14px}
+.depth .lay+.lay{border-top:1px dashed var(--line)}
+.depth .lay b{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#fff;border-radius:20px;padding:5px 0;text-align:center}
+.depth .l1{background:#fff3f1}.depth .l1 b{background:#f3a8a0}
+.depth .l2{background:#ffe6e3}.depth .l2 b{background:#e2707a}
+.depth .l3{background:#fbd3d2}.depth .l3 b{background:var(--deep)}
+.depth span{font-size:13.5px;color:var(--ink);font-weight:600}
+.depth small{display:block;font-size:12px;color:var(--body);font-weight:400;margin-top:1px}
+.freq{display:flex;gap:8px;margin-top:14px}
+.freq div{flex:1;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;background:#fff}
+.freq b{display:block;font-size:20px;font-weight:900;letter-spacing:-.02em;color:var(--deep)}
+.freq span{font-size:12px;color:var(--body)}
+
+/* 비교표 */
+.cmp{width:100%;border-collapse:collapse;margin-top:20px;font-size:13px;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.cmp th{padding:11px 8px;font-size:12px;font-weight:800;background:#f3eeec;color:var(--body)}
+.cmp th:last-child{background:var(--deep);color:#fff}
+.cmp td{padding:12px 8px;text-align:center;border-top:1px solid var(--line);color:var(--body);vertical-align:middle;width:50%}
+.cmp td:last-child{color:var(--ink);font-weight:700;background:#fff8f7}
+.cmp td small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--sub);margin-bottom:2px}
+
+/* 시술 과정 */
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.steps figure{position:relative;border-radius:12px;overflow:hidden;background:#000}
+.steps img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.steps figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 10px 10px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff;font-size:13px;font-weight:700;line-height:1.25}
+.steps figcaption i{font-style:normal;display:block;font-family:var(--serif);font-size:20px;color:var(--ac);line-height:1}
+
+/* 전후 */
+.ba{display:grid;gap:14px;margin-top:22px}
+.ba .pair{display:grid;grid-template-columns:1fr 1fr;gap:3px;border-radius:14px;overflow:hidden;position:relative}
+.ba .pair div{position:relative}
+.ba img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.ba span{position:absolute;left:8px;bottom:8px;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.6);padding:3px 8px;border-radius:20px}
+.ba .pair div:last-child span{background:var(--deep)}
+.ba .tag{position:absolute;top:8px;right:8px;z-index:2;font-size:9.5px;background:rgba(0,0,0,.55);color:#fff;padding:3px 7px;border-radius:20px}
+.ba p{font-size:13.5px;font-weight:700;margin-top:8px}
+
+/* 평점 */
+.rate{margin-top:20px;border:1px solid var(--line);border-radius:16px;padding:20px;text-align:center;background:#fff}
+.rate i{font-style:normal;color:#f2a900;font-size:22px;letter-spacing:3px}
+.rate b{display:block;font-size:46px;font-weight:900;letter-spacing:-.03em;line-height:1.1;margin-top:4px}
+.rate span{font-size:13.5px;color:var(--body)}
+.rvs{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:16px -22px 0;padding:0 22px 4px;scrollbar-width:none}
+.rvs::-webkit-scrollbar{display:none}
+.rvs figure{flex:0 0 86%;scroll-snap-align:center;margin:0}
+.rvs img{width:100%;border:1px solid var(--line);border-radius:14px;background:#fff}
+.rvhint{font-size:12px;color:var(--sub);text-align:center;margin-top:8px}
+.mapimg{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;border:1px solid var(--line);margin-top:16px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;justify-content:center}
+.chips span{font-size:12.5px;font-weight:600;border:1px solid var(--line);border-radius:20px;padding:6px 11px;background:#fff;color:var(--body)}
+
+/* 이벤트가 */
+.ev{margin-top:20px;border:1px solid rgba(255,255,255,.18);border-radius:16px;overflow:hidden}
+.ev .r{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;font-size:14px;color:rgba(255,255,255,.75)}
+.ev .r+.r{border-top:1px solid rgba(255,255,255,.14)}
+.ev .r b{font-size:16px;color:#fff}
+.ev .r.hit{background:var(--ac);color:#3a0612;font-weight:800}
+.ev .r.hit b{font-size:24px;font-weight:900;color:#3a0612;letter-spacing:-.02em}
+.dark .cdl{text-align:center}
+.dark .cd{justify-content:center}
+.dead{text-align:center;font-size:15px;font-weight:800;margin-top:20px}
+.dead em{font-style:normal;color:var(--ac)}
+
+/* 예약 순서 */
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
+.flow div{border:1px solid var(--line);border-radius:12px;padding:14px 8px;text-align:center;background:#fff}
+.flow b{display:block;font-family:var(--serif);font-size:24px;color:var(--deep);line-height:1}
+.flow span{display:block;font-size:12.5px;font-weight:600;margin-top:6px;line-height:1.3}
+
+/* FAQ */
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{margin-top:14px;border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:15px 22px 15px 0;font-size:15px;font-weight:700;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:2px;top:12px;font-size:20px;font-weight:400;color:var(--sub)}
+details[open] summary::after{content:"–"}
+details p{font-size:14px;color:var(--body);padding:0 0 16px}
+
+/* 병원 정보(짧게) */
+.clinic{margin-top:18px}
+.gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:18px -22px 0;padding:0 22px 4px;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:0 0 82%;margin:0;scroll-snap-align:center}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
+.gal figcaption{font-size:13px;color:var(--body);margin-top:7px}
+.loc{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.loc span,.loc a{font-size:12.5px;padding:6px 11px;border-radius:999px;background:#fff;color:var(--body)}
+.loc a{background:none;border:1px solid var(--line);color:var(--deep);font-weight:600}
+.galhint{font-size:12px;color:var(--sub);margin-top:6px;text-align:right}
+.clinic img{width:96px;height:120px;object-fit:cover;border-radius:10px}
+.clinic b{font-size:15px}
+.clinic p{font-size:13px;color:var(--body);margin-top:4px}
+.near{list-style:none;margin-top:14px;font-size:13.5px}
+.near li{display:flex;justify-content:space-between;padding:9px 0;border-top:1px solid var(--line)}
+.near em{font-style:normal;font-weight:700;color:var(--deep)}
+.notes{font-size:12px;color:var(--sub);line-height:1.7}
+footer{padding:20px 22px 28px;font-size:11px;color:var(--sub);line-height:1.6;border-top:1px solid var(--line)}
+
+/* 따라다니는 버튼 */
+.bar{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:100%;max-width:480px;z-index:30;background:#fff;border-top:1px solid var(--line);padding:8px 14px calc(10px + env(safe-area-inset-bottom))}
+.bar{display:flex;align-items:center;gap:10px;padding:9px 12px calc(9px + env(safe-area-inset-bottom));box-shadow:0 -8px 24px rgba(40,10,15,.12)}
+.bar .sum{flex:1;min-width:0;line-height:1.25}
+.bar .sum small{display:block;font-size:11.5px;color:var(--sub);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .sum b{display:inline-block;font-size:19px;font-weight:900;color:var(--deep);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.bar .btn{flex:0 0 54%;height:54px;flex-direction:column;gap:0;line-height:1.2;box-shadow:0 6px 16px rgba(37,211,102,.3)}
+.bar .btn small{font-size:11px;font-weight:600;opacity:.92}
+.bar.pop .sum b{animation:pop .35s}
+.toast{position:fixed;left:50%;bottom:130px;transform:translateX(-50%);background:rgba(20,20,20,.9);color:#fff;font-size:13px;padding:9px 14px;border-radius:20px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+.toast.on{opacity:1}
+/* 대만판 추가: 라인 버튼·가격표·글꼴 */
+:root{--line-g:#06c755;--sans:"Noto Sans HK","Noto Sans TC",Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.btn.ln{background:var(--wa);font-size:16px}
+.dpill{display:inline-block;font-size:12.5px;font-weight:700;color:#ffd9de;border:1px solid rgba(255,154,168,.45);border-radius:20px;padding:4px 11px;margin-top:2px}
+.dpill b,.dead b,.urg b,.cds b{font-variant-numeric:tabular-nums}
+.wahint{font-size:11.5px;text-align:center;opacity:.75;margin-top:6px}
+.hero h1 small{display:block;font-size:.5em;letter-spacing:-.01em;margin-top:6px;font-weight:800}
+.pricebox .cond{display:inline-block;margin-top:8px;font-size:12.5px;font-weight:700;background:rgba(255,154,168,.16);color:#ffd9de;border:1px solid rgba(255,154,168,.4);border-radius:20px;padding:4px 10px;opacity:1}
+.chips0{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chips0 span{font-size:12px;font-weight:700;border:1px solid rgba(255,255,255,.28);border-radius:20px;padding:5px 10px}
+/* 2026-11-30 섞은 시안: 부산식 담기 가격표 + 하단 합계 바 */
+.more0{display:block;margin-top:12px;text-align:center;font-size:13px;font-weight:700;color:#ffd9de;border:1px dashed rgba(255,154,168,.5);border-radius:12px;padding:10px}
+.stp{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:16px}
+.stp div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:10px 4px;text-align:center;font-size:12px;font-weight:700;line-height:1.3}
+.stp b{display:block;font-family:var(--serif);font-size:20px;color:var(--ac);line-height:1;margin-bottom:4px}
+.pm{list-style:none;margin-top:14px;border:1px solid rgba(255,255,255,.18);border-radius:16px;overflow:hidden}
+.pm li{display:grid;grid-template-columns:1fr auto;grid-template-areas:"nm pr" "nm add";column-gap:10px;row-gap:7px;align-items:center;padding:14px;border-bottom:1px solid rgba(255,255,255,.12);cursor:pointer;transition:background .15s;-webkit-tap-highlight-color:transparent}
+.pm li:last-child{border-bottom:0}
+.pm li.on{background:rgba(255,154,168,.14)}
+.pm .nm{grid-area:nm;min-width:0}
+.pm .nm b{display:block;font-size:15.5px;font-weight:900;letter-spacing:-.02em;line-height:1.3}
+.pm .nm b em{font-style:normal;font-size:10.5px;font-weight:800;color:#3a0612;background:var(--ac);border-radius:3px;padding:1px 5px;margin-left:5px;vertical-align:2px}
+.pm .nm b em.lo{background:#ffd34d}
+.pm .nm small{display:block;font-size:11.5px;color:rgba(255,255,255,.55);margin-top:2px}
+.pm .pr{grid-area:pr;text-align:right;white-space:nowrap}
+.pm .pr b{font-size:23px;font-weight:900;color:var(--ac);letter-spacing:-.03em;line-height:1}
+.pm .pr small{font-size:11.5px;font-weight:700;color:rgba(255,255,255,.6);margin-left:3px}
+.pm .add{grid-area:add;justify-self:end;font-size:12.5px;font-weight:800;border:1.5px solid var(--ac);color:var(--ac);border-radius:20px;padding:4px 12px;white-space:nowrap}
+.pm .add .o{display:none}
+.pm li.on .add{background:var(--ac);color:#3a0612}
+.pm li.on .add .a{display:none}.pm li.on .add .o{display:inline}
+.oth{margin-top:16px;padding:16px;border-radius:14px;border:1px dashed rgba(255,154,168,.5);background:rgba(255,255,255,.04)}
+.oth b{display:block;font-size:15px;font-weight:800}
+.oth p{font-size:12.5px;color:rgba(255,255,255,.65);margin-top:4px}
+.oth a{display:inline-block;margin-top:10px;font-size:13px;font-weight:800;color:#fff;background:var(--wa);border-radius:20px;padding:7px 14px}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.12)}100%{transform:scale(1)}}
+/* 2026-11-30 t=all(전체시술 가격표형 광고): 가격표 소재와 같은 갈색·금색 테마 + 부산 데이뷰식 표지(원내 사진 슬라이드+위치+카운트다운). 사용자 선택 「b로 가는데 표지만 a로」 */
+.hx{padding-bottom:0}
+.hx .ss{position:relative;aspect-ratio:390/480;overflow:hidden;background:var(--bg2)}
+.hx .ss img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:hxf 16s -1s infinite}
+.hx .ss img:nth-child(2){animation-delay:3s}.hx .ss img:nth-child(3){animation-delay:7s}.hx .ss img:nth-child(4){animation-delay:11s}
+@keyframes hxf{0%{opacity:0;transform:scale(1.03)}4%{opacity:1}25%{opacity:1}30%{opacity:0;transform:scale(1.09)}100%{opacity:0}}
+.hx .ss::after{content:"";position:absolute;left:0;right:0;bottom:0;height:50%;background:linear-gradient(transparent,rgba(0,0,0,.62));z-index:1}
+.hx .cap{position:absolute;left:22px;right:22px;bottom:22px;z-index:2;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.hx .cap .en{font-size:11px;font-weight:700;letter-spacing:.32em;opacity:.9}
+.hx .cap h1{font-size:31px;line-height:1.15;margin-top:4px}
+.hx .cap p{font-size:13.5px;font-weight:600;margin-top:6px}
+.hx .cap p i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--ac);margin:0 7px 2px 0;box-shadow:0 0 0 3px rgba(255,255,255,.3)}
+.cds{background:#140205;color:#fff;text-align:center;padding:14px 10px 16px}
+.cds p{font-size:13.5px;font-weight:700;opacity:.92}.cds p em{font-style:normal;color:var(--ac)}
+.cds .n{display:flex;justify-content:center;gap:12px;margin-top:4px}
+.cds .n span{font-size:34px;font-weight:900;letter-spacing:-.03em;line-height:1.1;font-variant-numeric:tabular-nums;display:flex;align-items:baseline}
+.cds .n small{font-size:14px;font-weight:700;margin-left:3px;opacity:.8}
+body.th-gold{--bg:#211915;--bg2:#2c221d;--ac:#e3c68d;--deep:#5e4630}
+.th-gold .cds{background:#15100d}
+.th-gold .pm .nm b em{color:#2a1d10}.th-gold .pm li.on .add{color:#2a1d10}
+.ba .one{border-radius:14px;overflow:hidden}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="urg">首次優惠 <span data-dlz>12月31日</span>截止 <b data-dday>D-29</b></div>
+
+<section class="hero">
+  <div class="top"><b>SEOUL GANGNAM</b><span>新論峴站 步行3分鐘</span></div>
+  <div class="ph"><img data-f="img" src="img/hero_b.jpg" alt=""><span class="ai">AI 生成模特兒</span></div>
+  <div class="copy">
+    <div class="badge"><small>首次限定</small><b data-f="badge">₩99K</b><i><span data-dl>12/31</span>前</i></div>
+    <p class="lead" data-f="lead"></p>
+    <h1 data-f="h1"></h1>
+  </div>
+  <div class="pricebox">
+    <p class="dpill"><span data-dlz>12月31日</span>截止・<b data-dday>D-29</b></p>
+    <div class="row"><span class="now" data-f="price"></span><span data-f="unit" style="font-size:15px;font-weight:700"></span></div>
+    <p>價錢另加10%增值稅・以韓圜結帳</p>
+    <span class="cond" data-f="cond"></span>
+    <p class="ctaline">撳 <b>WhatsApp</b> → 講低旅行日期就預約到</p>
+    <div class="cta2"><a href="#" class="btn ln" data-ln><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1.1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.4z"/></svg>WhatsApp 中文諮詢</a></div>
+    <p class="wahint">訊息開頭嘅優惠碼唔好刪，直接傳送就得</p>
+    <div class="chips0"><span>每人限一次</span><span>WhatsApp 中文諮詢</span><span>以韓圜結帳</span></div>
+    <a class="more0" href="#price">仲想做其他療程？一齊加入問 ↓</a>
+  </div>
+</section>
+
+<section class="sec cream">
+  <div class="eyebrow">你係咪都係咁？</div>
+  <h2 data-f="wh2"></h2>
+  <ul class="worry" data-f="worry"></ul>
+  <p class="answer" data-f="answer"></p>
+</section>
+
+<section class="sec dark">
+  <div class="eyebrow" data-f="wey"></div>
+  <h2 data-f="what"></h2>
+  <ul class="pts" data-f="pts"></ul>
+</section>
+
+<section class="sec">
+  <div class="eyebrow">點樣起作用</div>
+  <h2 data-f="hh2"></h2>
+  <p class="s" data-f="hs"></p>
+  <div class="depth" data-f="depth"></div>
+  <div class="freq" data-f="freq"></div>
+</section>
+
+<section class="sec cream">
+  <div class="eyebrow">比較一下</div>
+  <h2 data-f="ch2"></h2>
+  <table class="cmp" data-f="cmp"></table>
+  <p class="fine">*感受同效果因人而異。</p>
+</section>
+
+<section class="sec">
+  <div class="eyebrow">想要嘅樣</div>
+  <h2 data-f="bh2"></h2>
+  <div class="ba"><div><div class="pair"><em class="tag">AI 示意圖</em><div><img data-f="bab" src="" alt="" loading="lazy"><span>Before</span></div><div><img data-f="baa" src="" alt="" loading="lazy"><span>After</span></div></div><p data-f="bap"></p></div></div>
+  <p class="fine">以上為 AI 生成嘅示意圖，用嚟說明療程想達到嘅變化，並非真實病人。效果因人而異。</p>
+</section>
+
+<section class="sec dark" id="price">
+  <div class="eyebrow">PRICE MENU・首次優惠價</div>
+  <h2>想做嘅療程<br><em>加入後用 WhatsApp 問</em></h2>
+  <div class="stp"><div><b>1</b>揀想做嘅<br>療程</div><div><b>2</b>撳下面「用已揀<br>療程開始諮詢」</div><div><b>3</b>喺 WhatsApp<br>講旅行日期</div></div>
+  <ul class="pm" data-pm></ul>
+  <p class="fine">每人限一次・價錢另加10%增值稅・以韓圜結帳<br>ONDA 優惠價需一次購買60KJ（₩234,000），合計以60KJ計算</p>
+  <div class="oth"><b>想做嘅療程唔喺上面？</b><p>直接 WhatsApp 問，中文回覆。</p><a href="#" data-other>WhatsApp 問其他療程</a></div>
+  <p class="dead">優惠只到 <em data-dlz>12月31日</em>・<b data-dday>D-29</b></p>
+</section>
+
+<section class="sec cream">
+  <div class="eyebrow">點樣預約</div>
+  <h2>三個步驟，<br><em>WhatsApp 搞掂。</em></h2>
+  <div class="flow">
+    <div><b>1</b><span>加入療程<br>撳 WhatsApp</span></div>
+    <div><b>2</b><span>講旅行日期<br>幫你排時間</span></div>
+    <div><b>3</b><span>到診所諮詢・做療程</span></div>
+  </div>
+  <p class="s">小貼士：出發前1～2個星期預約，熱門時間好快爆滿。</p>
+</section>
+
+<section class="sec">
+  <div class="eyebrow">常見問題</div>
+  <h2>WhatsApp 之前</h2>
+  <div data-f="faq"></div>
+  <details><summary>價錢包唔包增值稅？</summary><p>唔包。所有價錢另加10%增值稅，以韓圜結帳。</p></details>
+  <details><summary>可以講中文嗎？</summary><p>可以。WhatsApp 用中文傳訊息，講低旅行日期就得。</p></details>
+  <details><summary>可唔可以同時做其他療程？</summary><p>可以，到診所諮詢時一齊傾。首次優惠每人限一次。</p></details>
+</section>
+
+<section class="sec cream">
+  <div class="eyebrow">診所環境</div>
+  <h2>去之前先睇睇<br><em>療程空間</em></h2>
+  <div class="loc"><span>新論峴站 7號出口 步行3分鐘</span><span>江南站 步行10分鐘</span><a href="#where">睇地圖 ↓</a></div>
+  <div class="gal">
+    <figure><img src="img/g_room.jpg" alt="療程室" loading="lazy"><figcaption>獨立療程室</figcaption></figure>
+    <figure><img src="img/g_consult.jpg" alt="諮詢室" loading="lazy"><figcaption>一對一諮詢室</figcaption></figure>
+    <figure><img src="img/g_lobby.jpg" alt="大廳" loading="lazy"><figcaption>等候大堂</figcaption></figure>
+    <figure><img src="img/g_desk.jpg" alt="接待區" loading="lazy"><figcaption>接待櫃台</figcaption></figure>
+    <figure><img src="img/g_powder.jpg" alt="化妝室" loading="lazy"><figcaption>療程後補妝嘅化妝間</figcaption></figure>
+  </div>
+  <p class="galhint">左右碌睇更多 →</p>
+</section>
+
+<section class="sec" id="where" style="border-top:1px solid var(--line)">
+  <div class="eyebrow">地點</div>
+  <h2>首爾江南・<br><em>新論峴站</em> 步行3分鐘</h2>
+  <div class="clinic">
+    <div><b>江南大路69街 8・4樓</b><p>首爾 瑞草區<br>新論峴站 7號出口 步行3分鐘<br>醫療機構資料於 WhatsApp 諮詢時提供</p></div>
+  </div>
+  <img class="mapimg" src="img/map.jpg" alt="地圖：新論峴站 7號出口 步行3分鐘" loading="lazy">
+  <ul class="near">
+    <li><span>新論峴站 9號線・7號出口</span><em>3分鐘</em></li>
+    <li><span>江南站 2號線・新盆唐線</span><em>10分鐘</em></li>
+  </ul>
+</section>
+
+<section class="sec" style="padding-bottom:24px">
+  <p class="notes">・首次優惠每人限一次<br>・所有價錢另加10%增值稅，以韓圜結帳<br>・ONDA 優惠價需一次購買60KJ（₩234,000），即每10KJ ₩39,000<br>・水飛梭需配搭其他療程，唔可以單獨預約<br>・實際療程內容於到診所諮詢時確認，效果因人而異<br>・療程後可能有暫時性泛紅、腫或刺痛</p>
+</section>
+
+<footer>首爾江南 醫美診所・醫療機構資料於 WhatsApp 諮詢時提供<br>上面模特兒同前後對比圖都係 AI 生成，並非真實病人。診所相片為實景。</footer>
+
+<div class="bar">
+  <div class="sum" data-sum></div>
+  <a href="#" class="btn ln" data-ln data-bt>用已揀療程開始諮詢<small>WhatsApp 中文諮詢</small></a>
+</div>
+</div>
+<script>
+// 2026-12-02 Claude: 대만 랜딩 → 홍콩판(make_hk.py로 생성). ?t=rejuran(기본)|onda|ulthera|all.
+// 상담은 WhatsApp(글로벌팀 확인 중). 번호·픽셀 ID가 정해지면 아래 두 줄만 채운다. 비어 있으면 버튼은 안내만 띄움.
+const WA_NUMBER = "";   // 예: "821012345678" (+, -, 공백 없이)
+const PIXEL_ID = "";    // 홍콩 광고 계정 픽셀(데이터 세트) ID
+// 마감(한국 시간). 임시값 — 끝날 때쯤 이 한 줄만 늦추면 화면의 날짜·카운트다운이 다 따라 바뀐다(11/24 사용자: 야금야금 늘림)
+const DEADLINE = new Date("2026-12-31T23:59:59+09:00").getTime();
+const IMG = "img/";
+const DK = new Date(DEADLINE + 9 * 36e5), DM = DK.getUTCMonth() + 1, DDAY = DK.getUTCDate();
+const DLEFT = Math.max(0, Math.ceil((DEADLINE - Date.now()) / 864e5)), DDT = DLEFT > 1 ? `D-${DLEFT - 1}` : DLEFT === 1 ? "今日截止" : "已結束";
+const D = {
+  rejuran: {
+    img: "hero_b.jpg", badge: "₩99K", lead: "去首爾玩順便打一針，<br>素顏都透亮。",
+    h1: "Rejuran<br><em>三文魚針 2cc</em><small>Rejuran Healer</small>", price: "₩99,000", unit: "2cc", cond: "首次限定・每人一次",
+    wh2: "皮膚越嚟越薄，<br><em>化妝成日浮粉？</em>",
+    worry: [["「粉底點搽都卡紋。」", "乾燥、細紋、化妝唔貼服"], ["「毛孔同暗啞越嚟越明顯。」", "護膚品搽幾多都一樣"], ["「喺首爾得幾日。」", "冇時間休息恢復"]],
+    answer: "三文魚針就係為咗呢個。",
+    wey: "咩係三文魚針", what: "由入面<br><em>將皮膚養返好。</em>",
+    pts: [["修復變薄嘅皮膚", "幫受損、乾燥嘅皮膚回復彈性"], ["膚質、細紋、毛孔", "整體膚質變幼、化妝更貼服"], ["第二日就化得妝", "針孔細、恢復快・因人而異"]],
+    hh2: "打入真皮層，<br><em>全臉均勻注射。</em>", hs: "Rejuran 三文魚針係韓國代表性嘅皮膚修復針劑，用幼針均勻注射全臉，由底層改善膚質。",
+    depth: [["表皮", "光澤・水潤感", "化妝更貼服"], ["真皮", "細紋・毛孔", "皮膚變厚實"], ["全臉", "2cc 均勻注射", "大約20～30分鐘"]],
+    freq: [["2cc", "全臉用量"], ["約30分鐘", "包敷麻"]],
+    ch2: "同水光針<br><em>有咩分別？</em>", cmp: [["一般水光針", "三文魚針"], ["目的", "補水", "修復＋補水"], ["適合", "乾燥", "變薄・細紋・毛孔"], ["感覺", "水潤一排", "膚質慢慢變好*"]],
+    bh2: "細緻、透亮嘅<br><em>素顏膚質。</em>", ba: "rejuran", bap: "膚質、毛孔同光澤",
+    eh2: "Rejuran 三文魚針 2cc<br><span style=\"color:var(--ac)\">₩99,000</span>", ev: [["療程", "Rejuran 三文魚針"], ["用量", "全臉 2cc"], ["首次價", "₩99,000", 1]],
+    barp: "Rejuran 三文魚針 2cc ₩99,000",
+    faq: [["痛唔痛？", "打之前會先敷麻藥，大部分人都接受到。感受因人而異。"], ["幾耐可以化妝？", "通常第二日就化得妝，可能有暫時性細針孔或泛紅。"]]
+  },
+  onda: {
+    img: "hero_c.jpg", badge: "₩39K", lead: "唔痛、唔使休息，<br>行街前就做得。",
+    h1: "ONDA<br><em>微波拉提 10KJ</em><small>微波溶脂・緊緻</small>", price: "₩39,000", unit: "10KJ", cond: "購買6萬J時每1萬J價（60KJ ₩234,000）",
+    wh2: "面頰肉肉哋，<br><em>影相成日要搵側面？</em>",
+    worry: [["「面頰同下巴啲肉一直喺度。」", "瘦咗塊面都唔見細"], ["「唔想打針、又唔想痛。」", "想搵溫和啲嘅方法"], ["「喺首爾得幾日。」", "冇時間休息恢復"]],
+    answer: "ONDA 就係為咗呢個。",
+    wey: "咩係 ONDA", what: "用微波<br><em>雕塑面部線條。</em>",
+    pts: [["針對面頰、下巴肉", "微波能量作用喺脂肪層"], ["唔使打針、冇傷口", "探頭喺皮膚上面滑動，有冷卻"], ["做完就去得行街", "大部分人即刻回復日常・因人而異"]],
+    hh2: "微波能量，<br><em>直達脂肪層。</em>", hs: "ONDA 用微波能量作用喺皮下脂肪層，同時兼顧緊緻，探頭有冷卻設計，過程溫和。",
+    depth: [["表皮", "冷卻保護", "減少唔舒服"], ["真皮", "緊緻", "皮膚更有彈性"], ["脂肪層", "面頰・下巴肉", "線條更利落"]],
+    freq: [["每10KJ", "₩39,000"], ["60KJ（優惠條件）", "₩234,000"]],
+    ch2: "同一般電波<br><em>有咩分別？</em>", cmp: [["一般電波", "ONDA"], ["能量", "射頻 RF", "微波"], ["重點", "緊緻", "面頰肉＋緊緻"], ["感覺", "較熱", "有冷卻・較溫和*"]],
+    bh2: "更利落嘅<br><em>下顎線條。</em>", ba: "onda", bap: "面頰同下顎線條",
+    eh2: "ONDA 10KJ<br><span style=\"color:var(--ac)\">₩39,000</span>", ev: [["優惠條件", "一次購買 60KJ"], ["60KJ", "₩234,000"], ["即每10KJ", "₩39,000", 1]],
+    barp: "ONDA 10KJ ₩39,000",
+    faq: [["痛唔痛？", "探頭有冷卻，大部分人覺得暖暖哋。感受因人而異。"], ["要做幾多KJ？", "優惠價需一次購買60KJ（₩234,000，即每10KJ ₩39,000），實際部位同分配到診所諮詢時按面型建議。"]]
+  },
+  ulthera: {
+    img: "hero_a.jpg", badge: "₩490K", lead: "去一轉首爾，<br>將下顎線搵返嚟。",
+    h1: "Ulthera<br><em>超聲刀 300發</em><small>Ulthera Prime</small>", price: "₩490,000", unit: "300發", cond: "首次價・300發",
+    wh2: "紮起馬尾嗰陣，<br><em>下顎線仲喺唔喺度？</em>",
+    worry: [["「影相下巴線越嚟越模糊。」", "面頰同下顎線開始向下"], ["「拉提療程太貴，一直冇做。」", "300發 ₩490,000"], ["「喺首爾得幾日。」", "冇時間休息恢復"]],
+    answer: "Ulthera 就係為咗呢個。",
+    wey: "咩係 Ulthera 超聲刀", what: "聚焦超聲波，<br><em>拉提到筋膜層。</em>",
+    pts: [["拉提、緊緻輪廓", "聚焦超聲波作用喺深層筋膜"], ["唔使開刀、冇傷口", "探頭貼住皮膚打"], ["一次搞掂全臉", "300發 ₩490,000"]],
+    hh2: "睇得到嘅超聲波，<br><em>打到應該打嘅深度。</em>", hs: "美國原廠 Ulthera Prime 可以一邊睇超聲波影像一邊打，按部位調整深度。",
+    depth: [["淺層", "細紋・膚質", "1.5mm"], ["真皮", "緊緻", "3.0mm"], ["筋膜層", "拉提輪廓", "4.5mm"]],
+    freq: [["300發", "₩490,000"], ["部位", "全臉・下顎線"]],
+    ch2: "拉提療程<br><em>係咪都一樣？</em>", cmp: [["一般拉提", "Ulthera Prime"], ["深度", "較淺", "可到筋膜層"], ["打法", "憑經驗", "一邊睇超聲波影像*"], ["方式", "唔開刀", "唔開刀・冇傷口"]],
+    bh2: "更清晰嘅<br><em>下顎線。</em>", ba: "onda", bap: "面頰同下顎線條",
+    eh2: "Ulthera 300發<br><span style=\"color:var(--ac)\">₩490,000</span>", ev: [["部位", "全臉・下顎線"], ["首次價・300發", "₩490,000", 1]],
+    barp: "Ulthera 超聲刀 300發 ₩490,000",
+    faq: [["痛唔痛？", "會有啲酸痛，大部分人忍受到。詳細喺 WhatsApp 講。"], ["使唔使休息？", "唔開刀、冇傷口，做完就可以照常行程。"]]
+  },
+  // 2026-11-30 Claude: 전체시술 가격표형 광고용(?t=all). 시술 설명 섹션은 숨기고 가격표를 히어로 바로 아래로, 미리 담기 없음.
+  all: {
+    img: "hero_b.jpg", badge: "₩9.9K", lead: "去首爾玩，<br>想做嘅療程一次問清楚。",
+    h1: "首次優惠<br><em>價目表 9項</em><small>Seoul Gangnam</small>", price: "₩9,900", unit: "起", cond: "9項療程・每人限一次",
+    wh2: "", worry: [], answer: "", wey: "", what: "", pts: [], hh2: "", hs: "", depth: [], freq: [],
+    ch2: "", cmp: [["", ""]], bh2: "", ba: "rejuran", bap: "", eh2: "", ev: [],
+    barp: "首次優惠價目表",
+    faq: [["唔知揀邊個好？", "將有興趣嘅療程加入，再用 WhatsApp 講低皮膚困擾，會用中文同你講邊個適合。"], ["可唔可以一次做幾項？", "可以。加入幾項一齊問，到診所諮詢時按膚況安排次序。"]]
+  }
+};
+// 담기 가격표(2026-11-30 섞은 시안). [키, 이름, 부제, 보이는 가격, 단위, 합계에 더할 금액, WhatsApp 메시지 줄]
+// ONDA는 60KJ 묶음이 조건이라 합계·메시지는 ₩234,000으로 계산한다.
+const MENU = [
+  ["rejuran", "Rejuran 三文魚針", "Rejuran Healer・全臉", "₩99,000", "2cc", 99000, "Rejuran 三文魚針 2cc ₩99,000"],
+  ["onda", "ONDA 微波拉提", "微波溶脂・需一次購買60KJ（₩234,000）", "₩39,000", "/10KJ", 234000, "ONDA 微波拉提 60KJ ₩234,000"],
+  ["ulthera", "Ulthera 超聲刀", "Ulthera Prime・全臉", "₩490,000", "300發", 490000, "Ulthera 超聲刀 300發 ₩490,000"],
+  ["pico", "Pico 皮秒激光", "首次限定1次", "₩9,900", "", 9900, "Pico 皮秒激光 首次限定 ₩9,900"],
+  ["aqua", "水飛梭 Aqua Peel", "首次限定1次・需配搭其他療程", "₩9,900", "", 9900, "水飛梭 Aqua Peel ₩9,900"],
+  ["botox", "Botox 去皺", "表情紋", "₩19,000", "", 19000, "Botox 去皺 ₩19,000"],
+  ["lala", "LaLa Peel 第四代換膚", "pH5.5 溫和換膚", "₩49,000", "", 49000, "LaLa Peel 第四代換膚 ₩49,000"],
+  ["potenza", "黃金微針 Potenza", "毛孔・全臉", "₩49,000", "", 49000, "黃金微針 Potenza ₩49,000"],
+  ["olidia", "Olidia 膠原針", "1cc", "₩49,000", "", 49000, "Olidia 膠原針 1cc ₩49,000"]
+];
+const Q = new URLSearchParams(location.search);
+const T = D[Q.get("t")] ? Q.get("t") : "rejuran", P = D[T];
+const $ = k => document.querySelectorAll(`[data-f="${k}"]`);
+const set = (k, html) => $(k).forEach(e => e.innerHTML = html);
+document.querySelector('[data-f="img"]').src = IMG + P.img;
+["badge", "lead", "h1", "price", "unit", "cond", "wh2", "answer", "wey", "what", "hh2", "hs", "ch2", "bh2", "bap", "eh2", "barp"].forEach(k => set(k, P[k]));
+set("worry", P.worry.map(([a, b]) => `<li>${a}<span>${b}</span></li>`).join(""));
+set("pts", P.pts.map(([a, b], i) => `<li><i>${i + 1}</i><div><b>${a}</b><span>${b}</span></div></li>`).join(""));
+set("depth", P.depth.map(([a, b, c], i) => `<div class="lay l${i + 1}"><b>${a}</b><span>${b}<small>${c}</small></span></div>`).join(""));
+set("freq", P.freq.map(([a, b]) => `<div><b>${a}</b><span>${b}</span></div>`).join(""));
+set("cmp", `<tr><th>${P.cmp[0][0]}</th><th>${P.cmp[0][1]}</th></tr>` + P.cmp.slice(1).map(([k, a, b]) => `<tr><td><small>${k}</small>${a}</td><td><small>${k}</small>${b}</td></tr>`).join(""));
+document.querySelector('[data-f="bab"]').src = IMG + `ba_${P.ba}_b.jpg`;
+document.querySelector('[data-f="baa"]').src = IMG + `ba_${P.ba}_a.jpg`;
+set("ev", P.ev.map(([a, b, hit]) => `<div class="r${hit ? " hit" : ""}"><span>${a}</span><b>${b}</b></div>`).join(""));
+// 광고에서 들어온 시술(T)을 맨 위에 두고 미리 담아 둔다
+// t=all(전체시술 가격표형 광고)은 순서 그대로, 미리 담지 않는다
+const ORDER = T === "all" ? MENU : [MENU.find(m => m[0] === T), ...MENU.filter(m => m[0] !== T)];
+document.querySelector("[data-pm]").innerHTML = ORDER.map(([k, n, s, p, u]) =>
+  `<li data-k="${k}"${k === T ? ' class="on"' : ""}><div class="nm"><b>${n}${k === T ? "<em>人氣</em>" : k === "pico" ? '<em class="lo">最平</em>' : ""}</b><small>${s}</small></div>` +
+  `<div class="pr"><b>${p}</b>${u ? `<small>${u}</small>` : ""}</div><span class="add"><span class="a">＋加入</span><span class="o">✓已加入</span></span></li>`).join("");
+set("faq", P.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join(""));
+document.querySelectorAll("[data-dl]").forEach(e => e.textContent = `${DM}/${DDAY}`);
+document.querySelectorAll("[data-dlz]").forEach(e => e.textContent = `${DM}月${DDAY}日`);
+document.title = P.barp.replace(/<[^>]+>/g, "") + "・首爾江南 首次優惠";
+if (T === "all") {
+  // 시술별 설명 섹션(고민·원리·비교·전후)을 숨기고 가격표를 히어로 바로 뒤로 올린다
+  ["wh2", "what", "hh2", "ch2", "bh2"].forEach(k => { const e = document.querySelector(`[data-f="${k}"]`); e && (e.closest("section").style.display = "none"); });
+  const hero = document.querySelector(".hero"), pr = document.querySelector("#price");
+  hero.after(pr);
+  // 표지(2026-11-30 사용자 선택): 테마는 가격표 소재와 같은 갈색·금색, 표지는 원내 사진 슬라이드+위치+카운트다운
+  document.body.classList.add("th-gold");
+  const ss = `<div class="ss">${["g_lobby", "g_room", "g_consult", "g_powder"].map(f => `<img src="${IMG}${f}.jpg" alt="">`).join("")}<div class="cap"><p class="en">SEOUL GANGNAM CLINIC</p><h1>首爾江南 醫美診所<br>首次優惠價目表</h1><p><i></i>新論峴站7號出口 步行3分鐘・WhatsApp 中文諮詢</p></div></div>`;
+  const cds = `<div class="cds"><p>首次優惠價 <em>${DM}月${DDAY}日截止</em>・<b data-dday>${DDT}</b></p></div>`;
+  hero.className = "hero hx";
+  hero.innerHTML = ss + cds;
+  // 이 페이지엔 모델·전후 사진이 없으니 AI 고지 줄을 빼고, 위 FAQ(여러 항목 같이)와 겹치는 공통 FAQ도 뺀다
+  const ft = document.querySelector("footer"); ft.innerHTML = ft.innerHTML.split("<br>")[0];
+  [...document.querySelectorAll("details summary")].find(e => e.textContent === "可唔可以同時做其他療程？")?.parentElement.remove();
+  document.title = "首爾江南 首次優惠價目表";
+}
+
+// 미리 채운 첫 문장 앞에 짧은 코드(LM-XXXX)를 넣어, 상담팀이 어느 광고·시술로 온 문의인지 알게 한다.
+// 코드는 페이지를 열 때마다 새로(Codex 12/01 지적: 30일 고정은 재방문이 예전 소재로 잡힘).
+const REF = (() => { const A = "ACDEFGHJKMNPQRTUVWXY34679"; let r = ""; const c = window.crypto; for (let i = 0; i < 4; i++) r += A[c ? c.getRandomValues(new Uint32Array(1))[0] % A.length : Math.floor(Math.random() * A.length)]; return r; })();
+const CODE = `LM-${REF}`;
+const msg = lines => (lines.length
+  ? "你好！我想預約首次優惠價：\n" + lines.map(l => "・" + l).join("\n") + "\n請問邊幾日可以預約？"
+  : "你好！我想問首次優惠價。") + `\n（優惠碼 ${CODE}）`;
+const waUrl = text => WA_NUMBER ? `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}` : "#";
+// 안드로이드는 intent로 앱을 바로 연다(메타 인앱 브라우저에서 wa.me가 웹으로 새는 문제, 데이뷰 11/26). 아이폰·PC는 wa.me 새 창.
+const waGo = text => {
+  const t = encodeURIComponent(text), web = `https://api.whatsapp.com/send?phone=${WA_NUMBER}&text=${t}`;
+  setTimeout(() => { location.href = `intent://send?phone=${WA_NUMBER}&text=${t}#Intent;scheme=whatsapp;S.browser_fallback_url=${encodeURIComponent(web)};end`; }, 150);
+};
+// 메타 픽셀: PageView + 버튼 클릭 Contact(페이지당 1번). trackSingle이라 같은 사이트의 다른 나라 픽셀엔 안 보낸다.
+if (PIXEL_ID) {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq("init", PIXEL_ID);
+  fbq("trackSingle", PIXEL_ID, "PageView");
+}
+let contacted = false;
+const contact = () => { if (contacted || !PIXEL_ID || !window.fbq) return; contacted = true; fbq("trackSingle", PIXEL_ID, "Contact", { content_name: "WhatsApp", content_category: "lumia_hk_" + T }, { eventID: `HK-${REF}` }); };
+let curText = msg([]);
+const onWa = (a, getText) => {
+  a.target = "_blank"; a.rel = "noopener";
+  a.addEventListener("click", e => {
+    if (!WA_NUMBER) { e.preventDefault(); alert("WhatsApp 號碼準備中"); return; }
+    contact();
+    if (!/Android/i.test(navigator.userAgent)) return;
+    e.preventDefault(); waGo(getText());
+  });
+};
+document.querySelectorAll("[data-ln]").forEach(a => onWa(a, () => curText));
+const OTHER = "你好！我想問其他療程嘅價錢，我想做嘅係：" + `\n（優惠碼 ${CODE}）`;
+document.querySelectorAll("[data-other]").forEach(a => { a.href = waUrl(OTHER); onWa(a, () => OTHER); });
+const bar = document.querySelector(".bar");
+const upd = bump => {
+  const on = [...document.querySelectorAll(".pm li.on")].map(li => MENU.find(m => m[0] === li.dataset.k));
+  const sum = on.reduce((a, m) => a + m[5], 0);
+  document.querySelector("[data-sum]").innerHTML = on.length
+    ? `<small>已揀 ${on.length} 項・未連稅合計</small><b>₩${sum.toLocaleString("en-US")}</b>`
+    : "<small>先揀想做嘅療程</small><b>可以揀幾項一齊問</b>";
+  curText = msg(on.map(m => m[6]));
+  document.querySelector("[data-bt]").innerHTML = on.length ? "用已揀療程開始諮詢<small>WhatsApp 中文諮詢</small>" : "WhatsApp 中文諮詢<small>直接開始諮詢</small>";
+  document.querySelectorAll("[data-ln]").forEach(a => { a.href = waUrl(curText); });
+  if (bump) { bar.classList.remove("pop"); void bar.offsetWidth; bar.classList.add("pop"); }
+};
+document.querySelectorAll(".pm li").forEach(li => li.addEventListener("click", () => { li.classList.toggle("on"); upd(true); }));
+upd(false);
+
+// 마감은 작은 날짜형(12/02 규칙: 초 단위 큰 카운트다운은 AI 템플릿 같아 안 씀)
+document.querySelectorAll("[data-dday]").forEach(e => e.textContent = DDT);
+</script>
+</body>
+</html>
