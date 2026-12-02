@@ -392,8 +392,10 @@ body.th-gold{--bg:#211915;--bg2:#2c221d;--ac:#e3c68d;--deep:#5e4630}
 <script>
 // 2026-12-02 Claude: 대만 랜딩 → 홍콩판(make_hk.py로 생성). ?t=rejuran(기본)|onda|ulthera|all.
 // 상담은 WhatsApp(글로벌팀 확인 중). 번호·픽셀 ID가 정해지면 아래 두 줄만 채운다. 비어 있으면 버튼은 안내만 띄움.
-const WA_NUMBER = "";   // 예: "821012345678" (+, -, 공백 없이)
-const PIXEL_ID = "";    // 홍콩 광고 계정 픽셀(데이터 세트) ID
+const WA_NUMBER = "821039206508";   // 홍콩 상담 왓츠앱 +82 010-3920-6508 (12/02 사용자)
+const PIXEL_ID = "3016251118729812";    // 홍콩 왓츠앱 픽셀 (DERNA HKTW, 12/02 사용자 생성)
+// 클릭 기록 웹앱(tools/wa-click-루미아_HK, 시트 1mHd6ucm…). 승민님 배포 후 /exec 주소를 넣는다. 비어 있으면 기록만 건너뜀.
+const LOG_URL = "";
 // 마감(한국 시간). 임시값 — 끝날 때쯤 이 한 줄만 늦추면 화면의 날짜·카운트다운이 다 따라 바뀐다(11/24 사용자: 야금야금 늘림)
 const DEADLINE = new Date("2026-12-31T23:59:59+09:00").getTime();
 const IMG = "img/";
@@ -536,19 +538,38 @@ if (PIXEL_ID) {
 }
 let contacted = false;
 const contact = () => { if (contacted || !PIXEL_ID || !window.fbq) return; contacted = true; fbq("trackSingle", PIXEL_ID, "Contact", { content_name: "WhatsApp", content_category: "lumia_hk_" + T }, { eventID: `HK-${REF}` }); };
+// 클릭 기록: 버튼 누를 때 코드·랜딩·고른 시술·광고 이름(utm_content)·fbclid·fbp·fbc를 시트로(페이지당 1번).
+// fbp·fbc는 픽셀이 늦게 뜨면 비므로 표준 형식으로 먼저 만들어 쿠키에 넣는다(픽셀이 그대로 이어 씀, 솔린 직행 페이지 방식).
+// Q(주소 파라미터)는 위 템플릿에 이미 있음
+const ck = n => (document.cookie.match("(?:^|; )" + n + "=([^;]*)") || [])[1] || "";
+const setCk = (n, v) => { document.cookie = `${n}=${v}; path=/; max-age=7776000; SameSite=Lax`; };
+const fbclid = Q.get("fbclid") || "";
+let fbp = ck("_fbp"); if (!fbp) { fbp = `fb.1.${Date.now()}.${Math.floor(Math.random() * 1e10)}`; setCk("_fbp", fbp); }
+let fbc = ck("_fbc"); if (!fbc && fbclid) { fbc = `fb.1.${Date.now()}.${fbclid}`; setCk("_fbc", fbc); }
+let curItems = "";
+let logged = false;
+const logClick = items => {
+  if (logged || !LOG_URL) return; logged = true;
+  const u = LOG_URL + "?" + new URLSearchParams({ code: CODE, ch: "WhatsApp", page: "hk-" + T, items,
+    ad: Q.get("utm_content") || "", camp: Q.get("utm_campaign") || "", lang: navigator.language || "",
+    tz: (Intl.DateTimeFormat().resolvedOptions().timeZone || ""), dev: /Android/i.test(navigator.userAgent) ? "Android" : /iPhone|iPad/i.test(navigator.userAgent) ? "iOS" : "PC·기타",
+    ref: document.referrer, fbclid, fbp, fbc });
+  try { fetch(u, { mode: "no-cors", keepalive: true }).catch(() => {}); } catch (_) { new Image().src = u; }
+};
 let curText = msg([]);
-const onWa = (a, getText) => {
+const onWa = (a, getText, items) => {
   a.target = "_blank"; a.rel = "noopener";
   a.addEventListener("click", e => {
     if (!WA_NUMBER) { e.preventDefault(); alert("WhatsApp 號碼準備中"); return; }
     contact();
+    logClick(items());
     if (!/Android/i.test(navigator.userAgent)) return;
     e.preventDefault(); waGo(getText());
   });
 };
-document.querySelectorAll("[data-ln]").forEach(a => onWa(a, () => curText));
+document.querySelectorAll("[data-ln]").forEach(a => onWa(a, () => curText, () => curItems));
 const OTHER = "你好！我想問其他療程嘅價錢，我想做嘅係：" + `\n（優惠碼 ${CODE}）`;
-document.querySelectorAll("[data-other]").forEach(a => { a.href = waUrl(OTHER); onWa(a, () => OTHER); });
+document.querySelectorAll("[data-other]").forEach(a => { a.href = waUrl(OTHER); onWa(a, () => OTHER, () => "기타 시술 문의"); });
 const bar = document.querySelector(".bar");
 const upd = bump => {
   const on = [...document.querySelectorAll(".pm li.on")].map(li => MENU.find(m => m[0] === li.dataset.k));
@@ -557,6 +578,7 @@ const upd = bump => {
     ? `<small>已揀 ${on.length} 項・未連稅合計</small><b>₩${sum.toLocaleString("en-US")}</b>`
     : "<small>先揀想做嘅療程</small><b>可以揀幾項一齊問</b>";
   curText = msg(on.map(m => m[6]));
+  curItems = on.map(m => m[0]).join(",");
   document.querySelector("[data-bt]").innerHTML = on.length ? "用已揀療程開始諮詢<small>WhatsApp 中文諮詢</small>" : "WhatsApp 中文諮詢<small>直接開始諮詢</small>";
   document.querySelectorAll("[data-ln]").forEach(a => { a.href = waUrl(curText); });
   if (bump) { bar.classList.remove("pop"); void bar.offsetWidth; bar.classList.add("pop"); }
