@@ -550,11 +550,14 @@ let curItems = "";
 let logged = false;
 const logClick = items => {
   if (logged || !LOG_URL) return; logged = true;
-  const u = LOG_URL + "?" + new URLSearchParams({ code: CODE, ch: "WhatsApp", page: "hk-" + T, items,
+  const u = LOG_URL + "?" + new URLSearchParams({ code: CODE, ch: "WhatsApp", page: "hk-" + T, items: items || T,
     ad: Q.get("utm_content") || "", camp: Q.get("utm_campaign") || "", lang: navigator.language || "",
     tz: (Intl.DateTimeFormat().resolvedOptions().timeZone || ""), dev: /Android/i.test(navigator.userAgent) ? "Android" : /iPhone|iPad/i.test(navigator.userAgent) ? "iOS" : "PC·기타",
     ref: document.referrer, fbclid, fbp, fbc });
-  try { fetch(u, { mode: "no-cors", keepalive: true }).catch(() => {}); } catch (_) { new Image().src = u; }
+  // 새 창·앱으로 넘어가도 살아남는 sendBeacon(POST, 웹앱 doPost)이 먼저, 안 되면 이미지 GET(Codex 12/02 지적)
+  let sent = false;
+  try { sent = !!(navigator.sendBeacon && navigator.sendBeacon(u)); } catch (_) {}
+  if (!sent) new Image().src = u;
 };
 let curText = msg([]);
 const onWa = (a, getText, items) => {
